@@ -1,9 +1,11 @@
-from langchain.document_loaders import PyPDFLoader, DirectoryLoader
+import os
+from langchain_community.document_loaders import PyPDFLoader, DirectoryLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
-from langchain.embeddings import HuggingFaceEmbeddings
+from langchain_community.embeddings import HuggingFaceEmbeddings
 from typing import List
 from langchain.schema import Document
 
+os.environ.setdefault("KMP_DUPLICATE_LIB_OK", "TRUE")
 
 #Extract Data From the PDF File
 def load_pdf_file(data):
