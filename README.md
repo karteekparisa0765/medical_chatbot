@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Build-a-Complete-Medical-Chatbot-with-LLMs-LangChain-Pinecone-Flask-AWS
 
 # How to run?
@@ -128,3 +129,7 @@ open up localhost:
    - ECR_REPO
    - PINECONE_API_KEY
    - GOOGLE_API_KEY
+=======
+# medical_chatbot
+this is a rag based gen ai project 
+>>>>>>> 45450ac40beef37bf10c587827755f8d73c88435
