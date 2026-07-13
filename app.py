@@ -55,7 +55,7 @@ def get_rag_chain():
         )
 
         retriever = docsearch.as_retriever(search_type="similarity", search_kwargs={"k": 3})
-        chat_model = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0.4)
+        chat_model = ChatGoogleGenerativeAI(model="gemini-3.5-flash", temperature=0.4)
         prompt = ChatPromptTemplate.from_messages(
             [
                 ("system", system_prompt),
@@ -89,5 +89,6 @@ def chat():
 
 
 
-if __name__ == '__main__':
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 8080)), debug=False, use_reloader=False)
+
+if __name__ == "__main__":
+    app.run(port=5000)
